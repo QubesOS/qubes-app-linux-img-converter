@@ -6,7 +6,7 @@ if  [ $# -ne 1 ] ; then
 exit 1
 fi
 
-mv -f "${1}" "${1}-untrusted"
+mv -fT "${1}" "${1}-untrusted"
 
 exec /usr/lib/qubes/qrexec-client-vm '@dispvm' qubes.GetImageRGBA \
 	/usr/lib/qubes/qimg-convert-client "${1}-untrusted" "${1}" \
